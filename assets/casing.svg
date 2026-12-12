@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="334" viewBox="0 0 1000 334">
+  <rect width="1000" height="334" rx="18" fill="#0d1117"/>
+  <text x="36" y="44" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="21" fill="#e6edf3">The dotted İ bug, and the fix</text>
+  <text x="964" y="44" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b98b8" text-anchor="end">same output on Node, Deno, Bun and every browser</text>
+  
+  <rect x="36" y="70" width="928" height="50" rx="10" fill="#11182a" stroke="#5a2a33"/>
+  <text x="58" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">"istanbul".toUpperCase()</text>
+  <text x="560" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#8b98b8">→</text>
+  <text x="600" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" fill="#ff7b72">"ISTANBUL"</text>
+  <text x="930" y="103" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ff7b72" text-anchor="middle">✗</text>
+  <rect x="36" y="132" width="928" height="50" rx="10" fill="#11182a" stroke="#2a3350"/>
+  <text x="58" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">trUpperCase("istanbul")</text>
+  <text x="560" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#8b98b8">→</text>
+  <text x="600" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" fill="#7ee787">"İSTANBUL"</text>
+  <text x="930" y="165" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#7ee787" text-anchor="middle">✓</text>
+  <rect x="36" y="194" width="928" height="50" rx="10" fill="#11182a" stroke="#5a2a33"/>
+  <text x="58" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">"IŞIK".toLowerCase()</text>
+  <text x="560" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#8b98b8">→</text>
+  <text x="600" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" fill="#ff7b72">"işik"</text>
+  <text x="930" y="227" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ff7b72" text-anchor="middle">✗</text>
+  <rect x="36" y="256" width="928" height="50" rx="10" fill="#11182a" stroke="#2a3350"/>
+  <text x="58" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#e6edf3">trLowerCase("IŞIK")</text>
+  <text x="560" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#8b98b8">→</text>
+  <text x="600" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" fill="#7ee787">"ışık"</text>
+  <text x="930" y="289" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#7ee787" text-anchor="middle">✓</text>
+</svg>

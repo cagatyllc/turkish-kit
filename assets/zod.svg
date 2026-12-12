@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="392" viewBox="0 0 1000 392">
+  <defs>
+    <filter id="shadow-form" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#000" flood-opacity="0.5"/>
+    </filter></defs>
+  <rect width="1000" height="392" rx="18" fill="#0d1117"/>
+  <text x="40" y="50" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">Drop-in Zod schemas</text>
+  <text x="624" y="50" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#e6edf3">…with Turkish messages</text>
+  <text x="40" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#7F7FD5" xml:space="preserve">import { z } from "zod";</text>
+  <text x="40" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#7F7FD5" xml:space="preserve">import { tckn, trIban, trPhone } from "turkish-kit/zod";</text>
+  <text x="40" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#e6edf3" xml:space="preserve"></text>
+  <text x="40" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#e6edf3" xml:space="preserve">const Customer = z.object({</text>
+  <text x="40" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#e6edf3" xml:space="preserve">  id:    tckn({ locale: "tr" }),</text>
+  <text x="40" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#e6edf3" xml:space="preserve">  iban:  trIban({ locale: "tr" }),</text>
+  <text x="40" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#e6edf3" xml:space="preserve">  phone: trPhone({ mobileOnly: true, locale: "tr" }),</text>
+  <text x="40" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#e6edf3" xml:space="preserve">});</text>
+  <g filter="url(#shadow-form)">
+    <rect x="600" y="66" width="360" height="306" rx="14" fill="#11182a" stroke="#2a3350"/>
+  </g>
+  
+  <text x="624" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8b98b8">T.C. Kimlik No</text>
+  <rect x="624" y="102" width="312" height="38" rx="8" fill="#0d1117" stroke="#ff7b72" stroke-width="1.5"/>
+  <text x="638" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#e6edf3">1729171606</text>
+  <text x="624" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ff7b72">Geçersiz T.C. kimlik numarası</text>
+  <text x="624" y="188" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8b98b8">IBAN</text>
+  <rect x="624" y="198" width="312" height="38" rx="8" fill="#0d1117" stroke="#7ee787" stroke-width="1.5"/>
+  <text x="638" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#e6edf3">TR29 0006 4000 0011 2345 6789 01</text>
+  <text x="624" y="256" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#7ee787">✓ Türkiye İş Bankası</text>
+  <text x="624" y="284" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8b98b8">Cep telefonu</text>
+  <rect x="624" y="294" width="312" height="38" rx="8" fill="#0d1117" stroke="#ff7b72" stroke-width="1.5"/>
+  <text x="638" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#e6edf3">0212 345 67 89</text>
+  <text x="624" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ff7b72">Geçersiz cep telefonu numarası</text>
+</svg>

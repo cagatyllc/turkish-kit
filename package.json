@@ -1,0 +1,72 @@
+{
+  "name": "turkish-kit",
+  "version": "1.0.0",
+  "description": "Turkish validators and text tools for TypeScript: TCKN, VKN, IBAN, phone, postal code, Turkish casing and sorting, slugs, lira in words. Zod schemas included.",
+  "keywords": [
+    "turkey",
+    "turkiye",
+    "turkish",
+    "tckn",
+    "tc-kimlik",
+    "vkn",
+    "vergi-no",
+    "iban",
+    "phone",
+    "slugify",
+    "sayiyi-yaziya",
+    "validation",
+    "zod",
+    "typescript"
+  ],
+  "author": "Çağatay Lüleci <cagatay@otoemsal.com> (https://github.com/cagatyllc)",
+  "license": "MIT",
+  "homepage": "https://github.com/cagatyllc/turkish-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cagatyllc/turkish-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cagatyllc/turkish-kit/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./zod": {
+      "types": "./dist/zod.d.ts",
+      "import": "./dist/zod.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "assets": "npm run build && node scripts/build-assets.mjs",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "zod": "^3.23.0 || ^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "zod": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}
